@@ -1,0 +1,14 @@
+/home/barasa/Quickmart_project/QuickMartPOS/bin/Debug/net8.0/QuickMartPOS
+/home/barasa/Quickmart_project/QuickMartPOS/bin/Debug/net8.0/QuickMartPOS.deps.json
+/home/barasa/Quickmart_project/QuickMartPOS/bin/Debug/net8.0/QuickMartPOS.runtimeconfig.json
+/home/barasa/Quickmart_project/QuickMartPOS/bin/Debug/net8.0/QuickMartPOS.dll
+/home/barasa/Quickmart_project/QuickMartPOS/bin/Debug/net8.0/QuickMartPOS.pdb
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/QuickMartPOS.GeneratedMSBuildEditorConfig.editorconfig
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/QuickMartPOS.AssemblyInfoInputs.cache
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/QuickMartPOS.AssemblyInfo.cs
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/QuickMartPOS.csproj.CoreCompileInputs.cache
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/QuickMartPOS.dll
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/refint/QuickMartPOS.dll
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/QuickMartPOS.pdb
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/QuickMartPOS.genruntimeconfig.cache
+/home/barasa/Quickmart_project/QuickMartPOS/obj/Debug/net8.0/ref/QuickMartPOS.dll
